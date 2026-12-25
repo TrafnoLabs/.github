@@ -4,7 +4,7 @@
 
 Trafno Labs makes **[Axiom](https://www.trafnoai.com/axiom/)**, one workspace where every app, every person and every AI agent shares the same data, the same rules and the same record. It is built on **[Foundation](https://github.com/TrafnoLabs/foundation)**, our open source platform.
 
-[Website](https://www.trafnoai.com/) · [Documentation](https://www.trafnoai.com/axiom/docs/) · [Pricing](https://www.trafnoai.com/pricing/) · [Blog](https://www.codeandcastles.com/code/) · [Discord](https://discord.gg/mxuQmmNTQ7)
+[Website](https://www.trafnoai.com/) · [Documentation](https://www.trafnoai.com/axiom/docs/) · [Pricing](https://www.trafnoai.com/pricing/) · [Blog](https://www.codeandcastles.com/code/) · [Trafno Community](https://chat.trafnoai.com/join/i2_VvmpMhIZ_WPkh6hAe5SMqrTYWZmDD7DLhKz5CUWTiXY)
 
 <a href="https://www.trafnoai.com/axiom/"><img src="https://raw.githubusercontent.com/TrafnoLabs/.github/main/profile/images/tasks-board.webp" alt="A project board in Axiom Tasks" width="800"></a>
 
@@ -41,5 +41,5 @@ Axiom puts that judgment into a product: the load-bearing decisions are made onc
 
 ## Get in touch
 
-- **Questions and feedback**: [Discord](https://discord.gg/mxuQmmNTQ7)
+- **Questions and feedback**: [Trafno Community](https://chat.trafnoai.com/join/i2_VvmpMhIZ_WPkh6hAe5SMqrTYWZmDD7DLhKz5CUWTiXY)
 - **Investors**: the [investor overview](https://www.trafnoai.com/investors/axiom/), or email [tony.richards@CodeAndCastles.com](mailto:tony.richards@CodeAndCastles.com)
